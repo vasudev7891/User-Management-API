@@ -14,7 +14,7 @@ const pool = mysql.createConnection({
     host: 'localhost',
     user: 'root',
     database: 'delta_app',
-    password: '230068',
+    password: 'YOUR_PASSWORD',
 });
 
 let getUser = () => {
